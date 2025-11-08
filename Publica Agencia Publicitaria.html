@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pública | Agencia de Publicidad</title>
+  <style>
+    :root {
+      --azul: #13294b;
+      --azul-claro: #1e3c72;
+      --gris: #f5f6fa;
+      --texto: #333;
+      --acento: #f1b24a;
+      font-family: 'Poppins', Arial, sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: var(--gris);
+      color: var(--texto);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(90deg, var(--azul), var(--azul-claro));
+      color: #fff;
+      padding: 20px 10%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--acento);
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1500') center/cover no-repeat;
+      color: white;
+      height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+      text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 25px;
+      max-width: 600px;
+    }
+
+    .hero a {
+      background: var(--acento);
+      color: #fff;
+      padding: 12px 28px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .hero a:hover {
+      background: #d99836;
+    }
+
+    section {
+      padding: 60px 10%;
+      text-align: center;
+    }
+
+    .servicios {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .servicio {
+      background: #fff;
+      border-radius: 10px;
+      padding: 30px 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      transition: transform 0.3s;
+    }
+
+    .servicio:hover {
+      transform: translateY(-8px);
+    }
+
+    .servicio h3 {
+      color: var(--azul);
+      margin-bottom: 10px;
+    }
+
+    .about {
+      background: #fff;
+      border-radius: 10px;
+      padding: 50px 40px;
+      margin-top: 40px;
+      text-align: left;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+
+    footer {
+      background: var(--azul);
+      color: #fff;
+      padding: 30px 10%;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: var(--acento);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+
+      .hero h2 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Pública</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <h2>Transformamos ideas en impacto visual</h2>
+    <p>En <strong>Pública</strong> te ayudamos a construir marcas que conectan. Publicidad, diseño y estrategia en un solo lugar.</p>
+    <a href="#contacto">Contáctanos</a>
+  </section>
+
+  <section id="servicios">
+    <h2>Nuestros Servicios</h2>
+    <div class="servicios">
+      <div class="servicio">
+        <h3>Branding</h3>
+        <p>Diseñamos la identidad visual que representa tu marca y la diferencia de la competencia.</p>
+      </div>
+      <div class="servicio">
+        <h3>Marketing Digital</h3>
+        <p>Campañas efectivas en redes sociales, SEO y estrategias que generan resultados reales.</p>
+      </div>
+      <div class="servicio">
+        <h3>Diseño Gráfico</h3>
+        <p>Desde logotipos hasta materiales publicitarios, creamos diseños que comunican y enamoran.</p>
+      </div>
+      <div class="servicio">
+        <h3>Producción Audiovisual</h3>
+        <p>Videos, animaciones y spots que elevan el mensaje de tu marca con creatividad y calidad.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <div class="about">
+      <p><strong>Pública</strong> es una agencia de publicidad guatemalteca dedicada a la creación de estrategias visuales efectivas. Nuestro equipo multidisciplinario de creativos, diseñadores y estrategas trabaja para hacer crecer tu marca con innovación y resultados medibles.</p>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contáctanos</h2>
+    <p>¿Tienes un proyecto en mente? Escríbenos y te ayudaremos a hacerlo realidad.</p>
+    <form onsubmit="enviarMensaje(event)" style="max-width:500px;margin:40px auto;text-align:left;">
+      <label>Nombre:</label><br>
+      <input type="text" id="nombre" required style="width:100%;padding:10px;margin:8px 0;border:1px solid #ccc;border-radius:6px;"><br>
+      <label>Correo:</label><br>
+      <input type="email" id="correo" required style="width:100%;padding:10px;margin:8px 0;border:1px solid #ccc;border-radius:6px;"><br>
+      <label>Mensaje:</label><br>
+      <textarea id="mensaje" rows="4" required style="width:100%;padding:10px;margin:8px 0;border:1px solid #ccc;border-radius:6px;"></textarea><br>
+      <button type="submit" style="background:var(--azul);color:#fff;border:none;padding:12px 25px;border-radius:8px;cursor:pointer;">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Pública. Todos los derechos reservados. | <a href="#">Instagram</a> | <a href="#">Facebook</a></p>
+  </footer>
+
+  <script>
+    function enviarMensaje(e){
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value;
+      alert(Gracias ${nombre}, tu mensaje ha sido enviado exitosamente.);
+      e.target.reset();
+    }
+  </script>
+
+</body>
+</html>
